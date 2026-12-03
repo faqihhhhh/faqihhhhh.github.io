@@ -3,7 +3,7 @@
   "languages": [
     {
       "language": "TypeScript",
-      "bytes": 1092347
+      "bytes": 1105595
     },
     {
       "language": "C#",
@@ -15,7 +15,7 @@
     },
     {
       "language": "Go",
-      "bytes": 578878
+      "bytes": 600431
     },
     {
       "language": "HTML",
@@ -63,7 +63,7 @@
     },
     {
       "language": "Makefile",
-      "bytes": 3689
+      "bytes": 3870
     },
     {
       "language": "Mako",
