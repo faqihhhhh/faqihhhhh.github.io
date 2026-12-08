@@ -3,7 +3,7 @@
   "languages": [
     {
       "language": "TypeScript",
-      "bytes": 1111363
+      "bytes": 1113548
     },
     {
       "language": "C#",
@@ -15,7 +15,7 @@
     },
     {
       "language": "Go",
-      "bytes": 606872
+      "bytes": 607318
     },
     {
       "language": "HTML",
@@ -27,7 +27,7 @@
     },
     {
       "language": "JavaScript",
-      "bytes": 345329
+      "bytes": 357461
     },
     {
       "language": "PHP",
@@ -35,7 +35,7 @@
     },
     {
       "language": "CSS",
-      "bytes": 76365
+      "bytes": 77251
     },
     {
       "language": "Shell",
@@ -55,7 +55,7 @@
     },
     {
       "language": "PLpgSQL",
-      "bytes": 20637
+      "bytes": 22334
     },
     {
       "language": "Dockerfile",
