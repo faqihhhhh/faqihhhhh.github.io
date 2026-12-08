@@ -3,7 +3,7 @@
   "languages": [
     {
       "language": "TypeScript",
-      "bytes": 1113548
+      "bytes": 1131069
     },
     {
       "language": "C#",
@@ -15,7 +15,7 @@
     },
     {
       "language": "Go",
-      "bytes": 607318
+      "bytes": 609536
     },
     {
       "language": "HTML",
@@ -27,7 +27,7 @@
     },
     {
       "language": "JavaScript",
-      "bytes": 357461
+      "bytes": 361232
     },
     {
       "language": "PHP",
@@ -35,7 +35,7 @@
     },
     {
       "language": "CSS",
-      "bytes": 77251
+      "bytes": 79193
     },
     {
       "language": "Shell",
@@ -47,7 +47,7 @@
     },
     {
       "language": "Astro",
-      "bytes": 42147
+      "bytes": 46027
     },
     {
       "language": "SCSS",
