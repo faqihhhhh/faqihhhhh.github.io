@@ -3,7 +3,7 @@
   "languages": [
     {
       "language": "TypeScript",
-      "bytes": 1141887
+      "bytes": 1149514
     },
     {
       "language": "C#",
@@ -15,7 +15,7 @@
     },
     {
       "language": "Go",
-      "bytes": 609536
+      "bytes": 615086
     },
     {
       "language": "HTML",
@@ -35,7 +35,7 @@
     },
     {
       "language": "CSS",
-      "bytes": 80916
+      "bytes": 81023
     },
     {
       "language": "Shell",
